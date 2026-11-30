@@ -1,158 +1,158 @@
 [[VST3Host]]
 arch = "aarch64"
-git-tree-sha1 = "71f842acd54ae5d3df45a150b74c65bc91ec7075"
+git-tree-sha1 = "9d98f8a6aae8e6e1210c5c851e19295689020a0a"
 os = "macos"
 
     [[VST3Host.download]]
-    sha256 = "2ee55c758c1a94a3d8468aefaeb35eb7df2baa9a9128234f247db153bb1dbb6b"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "74388ec9112c2baddc1e1ab31ae9d0a199041080e9ef1edcfa3f8258c582bc8a"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.aarch64-apple-darwin.tar.gz"
 [[VST3Host]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c6ca0968fd2f0b048e18a0da4ba329740ee10067"
+git-tree-sha1 = "b62cf632dd33aee1952a82bd3fe10ec810cad762"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "e726710d8282bc481aa094208eca67cc80502550545becbb2679c99b0d01a851"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "2d20eb7b8125e03b14ea7e4612f2a5b5a45df6434748f746f0b14c47c28cbf14"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.aarch64-linux-gnu-cxx11.tar.gz"
 [[VST3Host]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bf2a2f83ec40117c4e79cae538fe52dfed8bad21"
+git-tree-sha1 = "842ff13966c8dd40588a46ca87b4b58a94e67997"
 libc = "musl"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "75e2a7447e0d71a0b1606b1bfbf38ed71b9d1b393ccd52df3d38adc19fa55d6f"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "6a0edf19b8030314753b56e039c05fe0d75103a639b7cd87f7ea26ac10421c8e"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.aarch64-linux-musl-cxx11.tar.gz"
 [[VST3Host]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "61f81d560dabfd6fc66e40e41ef218ee6f3c657f"
+git-tree-sha1 = "c20609ca5476e65eaf00d4547e33eaf3fc14bbb2"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "fcfafc398e3487da3d9153f37e584af91be0fef5da27c486aa27982b4066b918"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "655614acec19a71b59f9518bb81f8015e50b1611e8fc44064f2aa521c83cbc44"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[VST3Host]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8019337c7c4f155e26bd508275f6a45e58bf211d"
+git-tree-sha1 = "7d77b4e8696ad3bba518cacd7cf2082396a92470"
 libc = "musl"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "bd4e2f18eaa418a1150ec55fa57d40c7528bcdfeab7aab8e6b8fb174511a7f90"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "8f8cfd42838fd0593ead4ea7212dfadbcd2ff07594afb02d4c7ee48bd40a39db"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[VST3Host]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "c71bac2ca8e258d760b3e4784a8dd37297f17975"
+git-tree-sha1 = "8bbc2e94a6ed60d3cc116e363119e09591b9d682"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "a6b3fbb12088b76014fe6b8ee2e9f6a3654e9df3250bf1a12eccaaf27989596b"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "3ae55a456a75fbbe149131d9fe25d941e2cea347b924ce8cd38911adc9fa5e8d"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[VST3Host]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "4a0fbc2e2b5e71df5c478342e964787c9e030049"
+git-tree-sha1 = "79547268c65601d1c7f9ea473b48a863417002dc"
 libc = "musl"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "d770dabf7bbc5abc0fa323e168ffcaf90b19b600db639630becb50a930b8f52c"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "fa7af201c49dd04601c6744608909858b3af56ddab44cab2accdad8c03e4bd24"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[VST3Host]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "a2d44edcffa50c3e5c30660e7bee8b42ec6ee855"
+git-tree-sha1 = "ec611fab4cb0aaa151b9fe0467e88ba432225d55"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "8347c6191aadbabea832cd80ca03ecda35492363e24df96a03f057335b3b4f83"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "6a5ac1a3ed038b596ba455b4d7878f0a0755c2e7ea5cd862e4ee71801d728100"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.i686-linux-gnu-cxx11.tar.gz"
 [[VST3Host]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "acb521b3d6c01f33b7d77f0925cbc75982d80e4d"
+git-tree-sha1 = "0643619f3c85249ffffa3ed0e24935cab51f00e4"
 libc = "musl"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "c2680cf13eabb86c3c2e95213157c9f11e94431122e2dcf457e46a8cbd2ec4d6"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "6968c6cd30b769275633362621c7d2fa30a0d0ed43572aee4b2c49a7e7d383d2"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.i686-linux-musl-cxx11.tar.gz"
 [[VST3Host]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "04a3752cd1826d371bd9f4a9ebe3a766baafe7b2"
+git-tree-sha1 = "04c2e2325f0c7e633cbb39d9b95346bdfc1a8428"
 os = "windows"
 
     [[VST3Host.download]]
-    sha256 = "d2f5790d56781dd9b5313aea6ded4c957fd994737ff68a3c81e37a9cb02fcac6"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "ba0dc8495932c8beff208987e8421c57bb1e752165165ee499accad56c96709d"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.i686-w64-mingw32-cxx11.tar.gz"
 [[VST3Host]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "8fcfdfd44ae17608a2a46237f306984a73fc8256"
+git-tree-sha1 = "dd9d83636773dc5de5ce174e36b2493a3e68af33"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "177c37ed52bc9bb4db275c5254806794bed9cc6487068f51ad1ae37342a41d2d"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "d5b8b6298299679b151925b3b842584ac0c92243b599a611668c54fbae4ec0b9"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[VST3Host]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bbf6342e094c76e6a1302e20536f9c21f2beb105"
+git-tree-sha1 = "fa7abbd412cc8700d06be519f7dd8a040827298a"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "f6d0ddec753ac29b1cf4df68272690bb6c7ee17525da0a376d0b893f808a5b80"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "5dfdbb782516aaf35542c196701e14ebc89933c6ea2380cda8049e8d9edfcbef"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.riscv64-linux-gnu-cxx11.tar.gz"
 [[VST3Host]]
 arch = "x86_64"
-git-tree-sha1 = "5ada430d734c9eb187b6a2ba58742b01ae8d6d2a"
+git-tree-sha1 = "8247a307fef3331429d221d25552c69ad6270f0e"
 os = "macos"
 
     [[VST3Host.download]]
-    sha256 = "1392fe6d0d540debacc7ec4ae70e18514bb35c52dd83ddcd81ad92c6e0765416"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "9f9f2b910a4b5a2cbf20253c1b8d2c1a80622110a531df682cbf0a638eb77a7b"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.x86_64-apple-darwin.tar.gz"
 [[VST3Host]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "40070e65faddbb6cf631939a7677d3870cc8ba00"
+git-tree-sha1 = "9f2b9bfd5a20a716b3ff6edb0dc727fcd5e963ff"
 libc = "glibc"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "fc72b22e24c1fa5875a2792f6eb5c42a4a6cc913349a56559d489abe80fde1b6"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "33e9059ca41752ba69bcc4356a58446a837299af356f635f6baa54e89b802278"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.x86_64-linux-gnu-cxx11.tar.gz"
 [[VST3Host]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1cad07e3e4000419680904a40bdd50807bf227be"
+git-tree-sha1 = "a63bfb75917498d33f0121ce7bcf27436d9b4e73"
 libc = "musl"
 os = "linux"
 
     [[VST3Host.download]]
-    sha256 = "cb58dd6375ec39d7236b0c45b7e24dc6b30bfcf3ee4871dd07bf903c9ec75854"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "372e93faced6e5343fcc2db3834f8d22a034209f00955aec7f49bc8b1d5aa54f"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.x86_64-linux-musl-cxx11.tar.gz"
 [[VST3Host]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "06b9d74009094c314b250e1782036ee610ea9da1"
+git-tree-sha1 = "382a513277c550db0dfd603a7ecb2a2bbe80eb86"
 os = "windows"
 
     [[VST3Host.download]]
-    sha256 = "cdbcdf989039109c6118a9c7859915076f78edb82d3be9dab8f5b67a8913ab7c"
-    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.3.0+2/VST3Host.v1.3.0.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "9db3b732629263dbe23e38c88b1f05d9f0d1cbacc48596cd237bce31655929b2"
+    url = "https://github.com/JuliaBinaryWrappers/VST3Host_jll.jl/releases/download/VST3Host-v1.8.2+0/VST3Host.v1.8.2.x86_64-w64-mingw32-cxx11.tar.gz"
